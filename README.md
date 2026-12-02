@@ -46,6 +46,16 @@ For the table, one line = one row; text before the tab goes to column 1, after i
 
 Without a template, table mode asks **Rows?** on each card: type a number + Enter (Esc keeps the current rows).
 
+### Same templates on all your PCs
+
+Add-on files never sync, so Notepad also keeps a copy of every template in your collection media as `_np_<name>.txt` (tag rules go into the collection settings). Templates and tag rules then reach your other PCs with the normal **Anki sync**. No extra cloud is needed.
+
+* A template that was changed on one PC only is copied to the other PCs.
+* A template that was changed on two PCs differently is a **conflict**. Nothing is overwritten and a message tells you which file. Choose in **Tools**:
+  * **Notepad: templates – This PC wins**: this PC's templates and tag rules go to sync. Then press Sync.
+  * **Notepad: templates – Sync wins**: the synced versions overwrite this PC.
+* Files starting with `_` (examples) and `.bak` files stay local. Deleting a template does not sync: delete `_np_<name>.txt` from `collection.media` too.
+
 ## Settings
 
 ⚙ in the panel or `Alt+S`. The raw JSON is in Tools → Add-ons → Notepad → Config (explained in `config.md`).

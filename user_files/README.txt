@@ -6,3 +6,5 @@ templates/   your TXT templates. File name = tag or deck, with "::" replaced by 
              (tag Pharma::Antibiotics -> Pharma__Antibiotics.txt).
              default.txt is used when nothing else matches.
              Examples: templates/_example_*.txt (rename to use them).
+             Your templates are also copied to collection.media as _np_<name>.txt,
+             so Anki sync brings them to your other PCs.
